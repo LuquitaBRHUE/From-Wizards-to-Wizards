@@ -1,0 +1,87 @@
+name: "Character, place, object or faction"
+description: "Create a new page or edit one that exists."
+title: "Page: "
+body:
+  - type: markdown
+    attributes:
+      value: "Everything here is public. Please do not post personal information."
+  - type: dropdown
+    id: type
+    attributes:
+      label: "What is it?"
+      options:
+        - "Character"
+        - "Place"
+        - "Object"
+        - "Faction"
+    validations:
+      required: true
+  - type: dropdown
+    id: action
+    attributes:
+      label: "What do you want to do?"
+      options:
+        - "Create a new page"
+        - "Edit a page that exists"
+    validations:
+      required: true
+  - type: input
+    id: name
+    attributes:
+      label: "Name"
+      description: "If the page exists, paste its link too."
+    validations:
+      required: true
+  - type: textarea
+    id: content
+    attributes:
+      label: "What should the page say?"
+      description: "Who or what it is, how it looks, what it is connected to, and in which period."
+    validations:
+      required: true
+  - type: dropdown
+    id: label
+    attributes:
+      label: "Is it canon?"
+      description: "All of them are welcome. We only need to know which is which."
+      options:
+        - "Canon: an official source says it"
+        - "Interpretation: my reading of a source"
+        - "Fan invention: I made it up"
+        - "A mix, explained in the text"
+        - "I am not sure"
+    validations:
+      required: true
+  - type: textarea
+    id: sources
+    attributes:
+      label: "Which sources support it?"
+      description: "Title, author, and page, chapter or card. Leave it empty if you made it up."
+    validations:
+      required: false
+  - type: input
+    id: credit
+    attributes:
+      label: "How should we credit you?"
+      description: "A nickname is fine."
+    validations:
+      required: true
+  - type: dropdown
+    id: ai
+    attributes:
+      label: "Did you use AI?"
+      options:
+        - "No"
+        - "Yes, for part of it"
+        - "Yes, for all of it"
+    validations:
+      required: true
+  - type: checkboxes
+    id: agreement
+    attributes:
+      label: "Before you send it"
+      options:
+        - label: "I made this or have permission to share it."
+          required: true
+        - label: "I understand that it only goes in with approval from @LuquitaBRHUE, and that it may be published here for free, with credit."
+          required: true

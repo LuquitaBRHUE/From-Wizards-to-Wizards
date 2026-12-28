@@ -1,0 +1,28 @@
+name: "Become a contributor"
+description: "Ask to join the regular contributors."
+title: "I want to contribute"
+body:
+  - type: markdown
+    attributes:
+      value: "Everything here is public. Please do not post personal information."
+  - type: textarea
+    id: help
+    attributes:
+      label: "What would you like to help with?"
+      description: "Stories, reviews, images, ideas, the app…"
+    validations:
+      required: true
+  - type: textarea
+    id: links
+    attributes:
+      label: "Anything you would like to show?"
+      description: "Public links only. This is optional."
+    validations:
+      required: false
+  - type: checkboxes
+    id: agreement
+    attributes:
+      label: "Before you send it"
+      options:
+        - label: "I understand that every change still needs approval from @LuquitaBRHUE."
+          required: true

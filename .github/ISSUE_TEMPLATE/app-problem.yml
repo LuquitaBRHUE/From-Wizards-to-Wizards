@@ -1,0 +1,38 @@
+name: "Problem in the app"
+description: "Something did not open, work or look right."
+title: "App: "
+body:
+  - type: markdown
+    attributes:
+      value: "Everything here is public. Please do not post personal information."
+  - type: textarea
+    id: happened
+    attributes:
+      label: "What happened?"
+      description: "Tell us what you did, what you saw and what you expected. A picture of the screen helps. Hide personal information first."
+    validations:
+      required: true
+  - type: input
+    id: where
+    attributes:
+      label: "Where in the app?"
+      description: "Chapter, scene, map, card…"
+    validations:
+      required: false
+  - type: dropdown
+    id: device
+    attributes:
+      label: "What were you using?"
+      options:
+        - "Phone"
+        - "Tablet"
+        - "Computer"
+    validations:
+      required: true
+  - type: input
+    id: browser
+    attributes:
+      label: "Which browser or phone model?"
+      description: "For example Chrome, Safari or Firefox."
+    validations:
+      required: false

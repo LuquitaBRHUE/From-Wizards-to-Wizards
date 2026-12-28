@@ -1,0 +1,67 @@
+name: "Image"
+description: "Send an illustration, a map or a study."
+title: "Image: "
+body:
+  - type: markdown
+    attributes:
+      value: "Everything here is public. Please do not post personal information."
+  - type: textarea
+    id: image
+    attributes:
+      label: "Your image"
+      description: "Drag the file into this box. Remove location and personal data from it first."
+    validations:
+      required: true
+  - type: input
+    id: shows
+    attributes:
+      label: "What does it show?"
+      description: "Character, place, object or scene, and the period if you know it."
+    validations:
+      required: true
+  - type: input
+    id: artist
+    attributes:
+      label: "Who made it?"
+      description: "The name to show in the credits, and a public link if you want one."
+    validations:
+      required: true
+  - type: dropdown
+    id: origin
+    attributes:
+      label: "How was it made?"
+      description: "The two are kept in separate folders and always labeled."
+      options:
+        - "By a person, without AI image generation"
+        - "With AI, fully or partly"
+    validations:
+      required: true
+  - type: input
+    id: tool
+    attributes:
+      label: "If you used AI, which tool and which reference images?"
+      description: "Leave it empty if you did not."
+    validations:
+      required: false
+  - type: dropdown
+    id: label
+    attributes:
+      label: "What is it?"
+      description: "All of them are welcome. We only need to know which is which."
+      options:
+        - "Canon: an official source says it"
+        - "Interpretation: my reading of a source"
+        - "Fan invention: I made it up"
+        - "A mix, explained in the text"
+        - "I am not sure"
+    validations:
+      required: true
+  - type: checkboxes
+    id: agreement
+    attributes:
+      label: "Before you send it"
+      options:
+        - label: "I made this or have permission to share it."
+          required: true
+        - label: "I understand that it only goes in with approval from @LuquitaBRHUE, and that it may be published here for free, with credit."
+          required: true

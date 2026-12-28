@@ -1,0 +1,21 @@
+name: "Idea or comment"
+description: "Share an idea, a comment or a question. No coding needed."
+title: "Idea: "
+body:
+  - type: markdown
+    attributes:
+      value: "Everything here is public. Please do not post personal information."
+  - type: textarea
+    id: idea
+    attributes:
+      label: "What would you like to say?"
+      description: "Use your own words. Even a hunch counts."
+    validations:
+      required: true
+  - type: input
+    id: about
+    attributes:
+      label: "Is it about something specific?"
+      description: "A story, a character, an image, the app… Leave it empty if not."
+    validations:
+      required: false

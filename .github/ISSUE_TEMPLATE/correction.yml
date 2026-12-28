@@ -1,0 +1,40 @@
+name: "Correction or source"
+description: "Fix a text, question a fact or add a source."
+title: "Correction: "
+body:
+  - type: markdown
+    attributes:
+      value: "Everything here is public. Please do not post personal information."
+  - type: dropdown
+    id: kind
+    attributes:
+      label: "What kind of correction?"
+      options:
+        - "Language or typo"
+        - "Hard to understand"
+        - "Continuity: it does not match another part"
+        - "Canon: a fact looks wrong"
+        - "A source to add"
+    validations:
+      required: true
+  - type: input
+    id: where
+    attributes:
+      label: "Where is it?"
+      description: "Link, file name, or chapter and scene."
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: "What is there now, and what should change?"
+      description: "Copy the sentence and write your version, or explain the problem."
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: "How do we know?"
+      description: "For facts: title, author, and page, chapter or card. Do not paste long passages."
+    validations:
+      required: false

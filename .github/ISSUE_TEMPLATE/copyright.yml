@@ -1,0 +1,31 @@
+name: "Copyright"
+description: "Ask for a credit correction or a removal."
+title: "Copyright: "
+body:
+  - type: markdown
+    attributes:
+      value: "Everything here is public. Please do not post personal information."
+  - type: input
+    id: material
+    attributes:
+      label: "Which material?"
+      description: "Link or file name."
+    validations:
+      required: true
+  - type: dropdown
+    id: request
+    attributes:
+      label: "What needs to be done?"
+      options:
+        - "Correct the credit"
+        - "Remove the material"
+        - "Something else"
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: "Tell us more"
+      description: "What the right credit is, or why it should be removed. If you own it, say so. Do not post documents."
+    validations:
+      required: true
