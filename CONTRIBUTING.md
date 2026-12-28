@@ -46,7 +46,7 @@ Using an AI agent to help you? Point it to [AGENTS.md](AGENTS.md) first.
 
 ## Becoming a regular contributor
 
-Ask @LuquitaBRHUE, by opening a request here or on Discord.
+Ask @LuquitaBRHUE, by opening a request here or on Discord: **`luquitahookadas`**.
 
 ## Copyright care
 

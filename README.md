@@ -25,7 +25,11 @@ You can contribute with literally anything:
 
 **You don't need to know how to code.** [Open a suggestion](../../issues/new/choose) and use your own words. To propose a change directly in the texts, see [how to contribute](CONTRIBUTING.md).
 
-Want to become a regular contributor? Just ask [@LuquitaBRHUE](https://github.com/LuquitaBRHUE), here or on Discord. Every change needs LuquitaBRHUE's approval before it goes in.
+Want to become a regular contributor? Just ask [@LuquitaBRHUE](https://github.com/LuquitaBRHUE), here or [on Discord](#contact). Every change needs LuquitaBRHUE's approval before it goes in.
+
+## Contact
+
+Want to talk directly to LuquitaBRHUE? On Discord, add or message **`luquitahookadas`**.
 
 ## What is in each folder
 

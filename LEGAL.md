@@ -18,4 +18,4 @@ This repository has no open software or content license, because we cannot licen
 
 ## Credit and removal requests
 
-If you own any material used here and want a credit corrected or the material removed, please [open a request](../../issues/new/choose). We will treat it as a priority.
+If you own any material used here and want a credit corrected or the material removed, please [open a request](../../issues/new/choose) or write to **`luquitahookadas`** on Discord. We will treat it as a priority.
