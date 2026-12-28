@@ -15,6 +15,35 @@ Thank you for helping to feed this story!
 
 **Nothing goes in without LuquitaBRHUE's approval.** This also applies to regular contributors.
 
+## Where does it go?
+
+Pick your line. The easy way is a form with a few questions. The direct way is the folder where the file lives.
+
+| I want to… | Easy way (form) | Direct way (folder) |
+| --- | --- | --- |
+| Share an idea, a comment or a question | [Idea or comment](../../issues/new?template=idea.yml) | Forms only |
+| Tell a story or a scene | [Story](../../issues/new?template=story.yml) | [stories](stories/README.md) |
+| Fix a text: language, clarity or continuity | [Correction or source](../../issues/new?template=correction.yml) | The file that needs the fix |
+| Send an image | [Image](../../issues/new?template=image.yml) | [art](art/README.md) |
+| Create or edit a character | [Character, place, object or faction](../../issues/new?template=encyclopedia.yml) | [characters](characters/README.md) |
+| Create or edit a place, an object or a faction | [Character, place, object or faction](../../issues/new?template=encyclopedia.yml) | [world](world/README.md) |
+| Add a source or question what is canon | [Correction or source](../../issues/new?template=correction.yml) | [sources](sources/README.md) |
+| Report a problem in the app | [Problem in the app](../../issues/new?template=app-problem.yml) | [app](app/README.md) |
+| Ask for a credit or a removal | [Copyright](../../issues/new?template=copyright.yml) | Form only. See the [legal notice](LEGAL.md) |
+| Become a regular contributor | [Become a contributor](../../issues/new?template=become-a-contributor.yml) | Form only |
+
+Every line ends the same way: [@LuquitaBRHUE](https://github.com/LuquitaBRHUE) reads it and decides.
+
+Using an AI agent to help you? Point it to [AGENTS.md](AGENTS.md) first.
+
+## Three labels for every fact
+
+| Label | Use it when |
+| --- | --- |
+| **Canon** | An official source says it or shows it. Name the source. |
+| **Interpretation** | It is your reading of a source. Say which one, and what is uncertain. |
+| **Fan invention** | You made it up. That is welcome, as long as it says so. |
+
 ## Becoming a regular contributor
 
 Ask @LuquitaBRHUE, by opening a request here or on Discord.
